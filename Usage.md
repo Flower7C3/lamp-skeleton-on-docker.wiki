@@ -16,11 +16,11 @@
 
 ## 3. Configure domains without symlink
 
-Just create proper domain directory in *./domains/* directory. See below the domains in **[WWW containers](#www-containers)** section.
+Just create proper domain directory in *./domains/* directory. See domains in **[WWW containers](Config-review#www-containers)** section.
 
 
 ## 4. Connection
 
-* Some containers has exposed ports to localhost. See below in **[Config review](#2-config-review)** section for more info.
+* Some containers has exposed ports to localhost. See in **[Config review](Config-review)** section for more info.
 * In applications instead docker container IP use container name as host address.
 * You can connect to container command line with docker: `docker exec -ti $CONTAINER_NAME bash`
