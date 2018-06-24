@@ -4,6 +4,7 @@
 * php55 - Apache server with PHP 5.5.x available on localhost via proxy container (domains __*.php55.127.0.0.1.xip.io__ from `./domains/*.php55.127.0.0.1.xip.io/web/` path)
 * php56 - Apache server with PHP 5.6.x available on localhost via proxy container (domains __*.php56.127.0.0.1.xip.io__ from `./domains/*.php56.127.0.0.1.xip.io/web/` path)
 * php70 - Apache server with PHP 7.0.x available on localhost via proxy container (domains __*.php70.127.0.0.1.xip.io__ from `./domains/*.php70.127.0.0.1.xip.io/web/` path)
+* php71 - Apache server with PHP 7.1.x available on localhost via proxy container (domains __*.php71.127.0.0.1.xip.io__ from `./domains/*.php71.127.0.0.1.xip.io/web/` path)
 
 All Apache servers will have 192.168.33.1 IP in `$_SERVER['REMOTE_ADDR']` variable.
 
@@ -20,4 +21,4 @@ All Apache servers will have 192.168.33.1 IP in `$_SERVER['REMOTE_ADDR']` variab
 * node4 - Node 4 and npm with exposed *8080* port to *9004* port at [127.0.0.1](http://127.0.0.1:9004)
 * node5 - Node 5 and npm with exposed *8080* port to *9005* port at [127.0.0.1](http://127.0.0.1:9005)
 * node6 - Node 6 and npm with exposed *8080* port to *9006* port at [127.0.0.1](http://127.0.0.1:9006)
-* yarn - Node 6 and yarn with exposed *8080* port to *9011* port at [127.0.0.1](http://127.0.0.1:9011)
+* node8 - Node 8 and npm with exposed *8080* port to *9008* port at [127.0.0.1](http://127.0.0.1:9008)
